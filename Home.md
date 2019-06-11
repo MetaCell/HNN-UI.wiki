@@ -1,7 +1,7 @@
 # Installing HNN-UI
 
 HNN-UI can be used from your web browser without the need to install anything on your local system. A test deployment is currently available [here](http://35.202.208.68), note that this has a limited number of simultaneous users, so if it is busy please try again at a later time.
-Alternatively HNN-UI can also be installed on your local system using a pre-packaged [Docker container](/Docker-installation).
+Alternatively HNN-UI can also be installed on your local system using a pre-packaged [Docker container](https://hub.docker.com/r/metacell/hnn-ui).
 
 # HNN-UI Documentation
 
