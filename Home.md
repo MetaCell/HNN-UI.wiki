@@ -15,7 +15,7 @@ The UI splits the workflows in two tabs available at the top of the screen: Run 
 
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki1.png)
 
-From the first tab it is possible to simulate the HNN model clicking on the rocket icon on the top right corner of the ui. 
+From the first tab it is possible to simulate the HNN model clicking on the rocket icon on the top right corner of the UI. 
 The Dipole plot is open by default, at the top of the screen, conveniently showing an experimental trace that we will be able to compare as a reference to the result of our simulation.
 
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki2.png)
