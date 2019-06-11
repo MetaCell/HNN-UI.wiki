@@ -16,7 +16,7 @@ The UI splits the workflows in two tabs available at the top of the screen: Run 
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki1.png)
 
 From the first tab it is possible to simulate the HNN model clicking on the rocket icon on the top right corner of the ui. 
-The Dipole plot is open by default, at the top of the screen, conveniently showing an experimental trace that we will be able to compare as a reference to the result of our simualtion.
+The Dipole plot is open by default, at the top of the screen, conveniently showing an experimental trace that we will be able to compare as a reference to the result of our simulation.
 
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki2.png)
 
@@ -28,11 +28,11 @@ Using the plot menu (the first icon from the right at the top) you can choose am
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki5.png)
 
 The plots can be re-arranged on the screen simply clicking on their labels and dragging them in a different position. 
-Each plot can also be minimized and maximed using the icons on the top right corner of each.
+Each plot can also be minimized and maximized using the icons on the top right corner of each.
 
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki6.png)
 
-Fromt the 3D Canvas window (opened by default, second icon from the right at the top) it is possible to inspect the morphologies of the simulated network:
+From the 3D Canvas window (opened by default, second icon from the right at the top) it is possible to inspect the morphologies of the simulated network:
 
 ![](https://raw.githubusercontent.com/MetaCell/HNN-UI/development/docs/wiki7.png)
 
